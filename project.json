@@ -1,0 +1,33 @@
+{
+  "title": "t14_moreno",
+  "date": "16/10/25",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "CrucigramaFiguras.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 9,
+  "totalSize": 184481,
+  "files": [
+    "CrucigramaFiguras.jclic",
+    "CrucigramaFiguras.jclic.js",
+    "crucipre__1_.png",
+    "crucires22.png",
+    "favicon.ico",
+    "figurasgeo.jpg",
+    "figurasopciones.png",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}

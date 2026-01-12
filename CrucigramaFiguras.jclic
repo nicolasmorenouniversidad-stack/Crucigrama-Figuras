@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="CrucigramaFiguras" version="0.1.3">
+ <settings>
+  <title>t14_moreno</title>
+  <revision description="created" date="10/16/25" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="Figuras" />
+ </sequence>
+ <activities>
+  <activity class="@associations.ComplexAssociation" name="Figuras" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <font family="Segoe Print" size="26" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡Completa el crucigrama uniendo con las letras!</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <font family="Segoe Print" size="26" bold="true" />
+      <color background="0xFFFFFF" />
+     </style>
+     <p>¡Felicidades, lo completaste!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFFF">
+     <image name="FigurasGEO.jpg" tiled="true" />
+     <counters time="true" actions="true" score="true" />
+    </container>
+    <window bgColor="0xC0C0C0" transparent="true" border="false" />
+    <skin file="@blue.xml" />
+   </settings>
+   <cells rows="12" cols="16" border="false" image="CruciPre (1).png" id="primary">
+    <style />
+    <shaper class="@Rectangular" cols="16" rows="12" />
+    <ids>-1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 0 2 4 6 8 10 12 9 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 9 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 12 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 3 12 6 11 2 6 11 1 -1 -1 -1 -1 -1 -1 -1 2 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 4 -1 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 3 -1 -1 -1 5 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 7 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1</ids>
+   </cells>
+   <cells rows="7" cols="2" border="true" image="FigurasOpciones.png" id="secondary">
+    <style />
+    <shaper class="@Rectangular" cols="2" rows="7" />
+   </cells>
+   <cells rows="12" cols="16" border="true" image="CruciRes22.png" id="solvedPrimary">
+    <style />
+    <shaper class="@Rectangular" cols="16" rows="12" />
+   </cells>
+   <scramble times="31" primary="false" secondary="false" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="FigurasGEO.jpg" file="figurasgeo.jpg" />
+  <media name="CruciPre (1).png" file="crucipre__1_.png" />
+  <media name="CruciRes22.png" file="crucires22.png" />
+  <media name="FigurasOpciones.png" file="figurasopciones.png" />
+ </mediaBag>
+</JClicProject>
+
